@@ -3,7 +3,7 @@ import zipfile
 R=Path(__file__).resolve().parents[1]
 # Rebuilding Blender can quantize smoothed normals a few units in the fifth
 # decimal. Preserve the unrelated cabin OBJ byte-for-byte from the last ZIP.
-with zipfile.ZipFile(R/'dist/C919-MTR4-1.20.4.zip') as z:
+with zipfile.ZipFile(R/'dist/C919-MTR4.zip') as z:
  p='assets/c919/models/cabin_cea164.obj';old=z.read(p);new=(R/p).read_bytes()
  assert [l for l in old.splitlines() if not l.startswith(b'vn ')]==[l for l in new.splitlines() if not l.startswith(b'vn ')]
  (R/p).write_bytes(old)

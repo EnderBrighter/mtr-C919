@@ -1,8 +1,8 @@
 {
   "status": "PASS",
   "scope": "Source world vertices versus actual runtime OBJ; static nominal planning datum, not in-game acceptance",
-  "source_vertices": 185806,
-  "obj_vertices": 185806,
+  "source_vertices": 411856,
+  "obj_vertices": 411856,
   "source_to_obj": "(X,Y,Z) -> (X,Z,-Y), metres; no translation",
   "modelYOffset": 0,
   "nose_to_nose_gear_m": 5.28,

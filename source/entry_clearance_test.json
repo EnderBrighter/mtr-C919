@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "cabin": "test",
+  "scope": "Conservative furniture AABB check; not a game boarding test",
+  "furniture_obstacles": 92,
+  "seats": 0,
+  "blocked_zones": {
+    "front_vestibule": [],
+    "rear_vestibule": [],
+    "front_aisle_link": [],
+    "rear_aisle_link": []
+  },
+  "rear_lavatory_seat_intersections": 0,
+  "rear_lavatory_clearance_to_door_m": null
+}

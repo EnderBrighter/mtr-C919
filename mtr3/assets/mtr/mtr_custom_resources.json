@@ -1,0 +1,124 @@
+{
+  "custom_trains": {
+    "c919_cea": {
+      "name": "C919 | 东方航空 B-919A",
+      "color": "153B75",
+      "description": "164座。 MTR3 + NTE 0.5.2。",
+      "base_type": "airplane_39_3",
+      "rider_offset": 2.45,
+      "has_gangway_connection": false,
+      "bogie_position": 0,
+      "script_texts": [
+        "var C919_CONFIG = {\"body\": \"c919:models/c919.obj\", \"cabin\": \"c919:models/cabin_cea164.obj\", \"texture\": \"c919:models/cea.png\"};"
+      ],
+      "script_files": [
+        "c919:scripts/main.js"
+      ]
+    },
+    "c919_cca": {
+      "name": "C919 | 中国国际航空 B-919X",
+      "color": "CC1932",
+      "description": "158座。 MTR3 + NTE 0.5.2。",
+      "base_type": "airplane_39_3",
+      "rider_offset": 2.45,
+      "has_gangway_connection": false,
+      "bogie_position": 0,
+      "script_texts": [
+        "var C919_CONFIG = {\"body\": \"c919:models/c919.obj\", \"cabin\": \"c919:models/cabin_cca158.obj\", \"texture\": \"c919:models/cca.png\"};"
+      ],
+      "script_files": [
+        "c919:scripts/main.js"
+      ]
+    },
+    "c919_csn": {
+      "name": "C919 | 南方航空交付版 B-919J",
+      "color": "008FC9",
+      "description": "164座。 MTR3 + NTE 0.5.2。",
+      "base_type": "airplane_39_3",
+      "rider_offset": 2.45,
+      "has_gangway_connection": false,
+      "bogie_position": 0,
+      "script_texts": [
+        "var C919_CONFIG = {\"body\": \"c919:models/c919.obj\", \"cabin\": \"c919:models/cabin_csn164.obj\", \"texture\": \"c919:models/csn.png\"};"
+      ],
+      "script_files": [
+        "c919:scripts/main.js"
+      ]
+    },
+    "c919_comac": {
+      "name": "C919 | 商飞经典首飞 B-001A",
+      "color": "8DC41E",
+      "description": "0个乘客座位；测试设备舱示意。 MTR3 + NTE 0.5.2。",
+      "base_type": "airplane_39_3",
+      "rider_offset": 2.45,
+      "has_gangway_connection": false,
+      "bogie_position": 0,
+      "script_texts": [
+        "var C919_CONFIG = {\"body\": \"c919:models/c919.obj\", \"cabin\": \"c919:models/cabin_test.obj\", \"texture\": \"c919:models/comac.png\"};"
+      ],
+      "script_files": [
+        "c919:scripts/main.js"
+      ]
+    },
+    "c919_comac_white": {
+      "name": "C919 | 商飞白色交付前 B-001J",
+      "color": "8DC41E",
+      "description": "164座；内饰为交付型布局近似。 MTR3 + NTE 0.5.2。",
+      "base_type": "airplane_39_3",
+      "rider_offset": 2.45,
+      "has_gangway_connection": false,
+      "bogie_position": 0,
+      "script_texts": [
+        "var C919_CONFIG = {\"body\": \"c919:models/c919.obj\", \"cabin\": \"c919:models/cabin_cea164.obj\", \"texture\": \"c919:models/comac_white.png\"};"
+      ],
+      "script_files": [
+        "c919:scripts/main.js"
+      ]
+    },
+    "c919_comac_express": {
+      "name": "C919 | 商飞快线 B-658M",
+      "color": "8DC41E",
+      "description": "164座；内饰未确认，暂用通用布局。 MTR3 + NTE 0.5.2。",
+      "base_type": "airplane_39_3",
+      "rider_offset": 2.45,
+      "has_gangway_connection": false,
+      "bogie_position": 0,
+      "script_texts": [
+        "var C919_CONFIG = {\"body\": \"c919:models/c919.obj\", \"cabin\": \"c919:models/cabin_cea164.obj\", \"texture\": \"c919:models/comac_express.png\"};"
+      ],
+      "script_files": [
+        "c919:scripts/main.js"
+      ]
+    },
+    "c919_csn_gba": {
+      "name": "C919 | 南航大美湾区 [DEMO] B-658W",
+      "color": "008FC9",
+      "description": "164座；彩绘尚未完全复刻，内饰按南航三舱近似。 MTR3 + NTE 0.5.2。",
+      "base_type": "airplane_39_3",
+      "rider_offset": 2.45,
+      "has_gangway_connection": false,
+      "bogie_position": 0,
+      "script_texts": [
+        "var C919_CONFIG = {\"body\": \"c919:models/c919.obj\", \"cabin\": \"c919:models/cabin_csn164.obj\", \"texture\": \"c919:models/csn_gba.png\"};"
+      ],
+      "script_files": [
+        "c919:scripts/main.js"
+      ]
+    },
+    "c919_yangtze": {
+      "name": "C919 | 金鹏",
+      "color": "153B75",
+      "description": "164座；涂装尚未完全复刻，内饰未确认。 MTR3 + NTE 0.5.2。",
+      "base_type": "airplane_39_3",
+      "rider_offset": 2.45,
+      "has_gangway_connection": false,
+      "bogie_position": 0,
+      "script_texts": [
+        "var C919_CONFIG = {\"body\": \"c919:models/c919.obj\", \"cabin\": \"c919:models/cabin_cea164.obj\", \"texture\": \"c919:models/yangtze.png\"};"
+      ],
+      "script_files": [
+        "c919:scripts/main.js"
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "assets/c919/models/c919.mtl": {
+    "bytes": 78,
+    "sha256": "8ea72939ff1bce450190e532de2e6c577f6a9e112f8b65d4019f2715ec91352b"
+  },
+  "assets/c919/models/c919.obj": {
+    "bytes": 57285549,
+    "sha256": "436067dd635d3b124e6c6b6b05a3f287739dcab5c2b595a3de2ce4d9fef456e4"
+  },
+  "assets/c919/models/cabin_cca158.obj": {
+    "bytes": 45585488,
+    "sha256": "bceb21b3e69c60658402936263cd69c155d8cfa76de4bae01b7a2f618999fe69"
+  },
+  "assets/c919/models/cabin_cea164.obj": {
+    "bytes": 46573172,
+    "sha256": "a8077eba413bfd69cb750d71f7444afc7d9a7510357ffce700f472de959c2f5f"
+  },
+  "assets/c919/models/cabin_csn164.obj": {
+    "bytes": 46572824,
+    "sha256": "e421308142be28a3fbea21b3d091eb2bc96d0301b5b13397eba1ea2b9b60056d"
+  },
+  "assets/c919/models/cabin_test.obj": {
+    "bytes": 18980167,
+    "sha256": "1257cdf4890c8345a728848ffc32a4bcd3c699cd7e552e9aab45c7d2c6a0f1ca"
+  },
+  "assets/c919/models/cca.png": {
+    "bytes": 284005,
+    "sha256": "258f0d4ecba335fd4da9d9f6a5a5a17f5338a09e14c034c9fba3688959fdb874"
+  },
+  "assets/c919/models/cea.png": {
+    "bytes": 316023,
+    "sha256": "d7c506816b615c986fea151862d572b8a9a5990bc1fda19c1f6f5c66ac4ea6fe"
+  },
+  "assets/c919/models/comac.png": {
+    "bytes": 395633,
+    "sha256": "0ccda535add1dac7a3295c5b500d510e5e0bad91ba0171ba8e707a77f6b40fa9"
+  },
+  "assets/c919/models/comac_express.png": {
+    "bytes": 411030,
+    "sha256": "cd15aeca22754e42a35ccdd05b85db726635a0f76e321eac0da6d6aceb8fc129"
+  },
+  "assets/c919/models/comac_white.png": {
+    "bytes": 379246,
+    "sha256": "41f23d2c3cfac45729d8e05686347e42cc7ff90c2039fcd9d04a90f92fe2110a"
+  },
+  "assets/c919/models/csn.png": {
+    "bytes": 434107,
+    "sha256": "a384da9a3cf2f0fbbca796718a568826a57020483aff206a15b45de829344ade"
+  },
+  "assets/c919/models/csn_gba.png": {
+    "bytes": 2951522,
+    "sha256": "6b05ca3856f3a4ae04cb072601d5f1bd8b5fec28e093c5aafd3d92fe07f22247"
+  },
+  "assets/c919/models/default.png": {
+    "bytes": 316023,
+    "sha256": "d7c506816b615c986fea151862d572b8a9a5990bc1fda19c1f6f5c66ac4ea6fe"
+  },
+  "assets/c919/models/yangtze.png": {
+    "bytes": 867890,
+    "sha256": "9758565dd9f07cfebda3d411932490f6deda6c47751f5dba9f9cefaff13e433e"
+  },
+  "assets/c919/scripts/main.js": {
+    "bytes": 4221,
+    "sha256": "2e4fdabe4d725ded606c2b68642adbc25673d9c3b640f58820a2a0b2a74ca331"
+  },
+  "assets/mtr/mtr_custom_resources.json": {
+    "bytes": 4628,
+    "sha256": "9e112ac586794a99a01a0623e0f61c06c7cff6116642b2881ac89531bb36b700"
+  },
+  "pack.mcmeta": {
+    "bytes": 208,
+    "sha256": "d1dc06f4e0ed80d745250fb49ccb386d8fac30428206a8653dec8278198fec55"
+  },
+  "pack.png": {
+    "bytes": 37539,
+    "sha256": "4465cea83a0fec93ea203605988473c8f63c285eac133dcbcbf9406ed893ffb2"
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "cabin": "cea164",
+    "moved": [
+      "Rear lavatory L",
+      "Rear lavatory L door handle",
+      "Rear lavatory L door seam",
+      "Rear lavatory R",
+      "Rear lavatory R door handle",
+      "Rear lavatory R door seam"
+    ],
+    "export": {
+      "vertices": 135180,
+      "triangles": 231500
+    }
+  },
+  {
+    "cabin": "cca158",
+    "moved": [
+      "Rear lavatory L",
+      "Rear lavatory L door handle",
+      "Rear lavatory L door seam",
+      "Rear lavatory R",
+      "Rear lavatory R door handle",
+      "Rear lavatory R door seam"
+    ],
+    "export": {
+      "vertices": 132540,
+      "triangles": 226508
+    }
+  },
+  {
+    "cabin": "csn164",
+    "moved": [
+      "Rear lavatory L",
+      "Rear lavatory L door handle",
+      "Rear lavatory L door seam",
+      "Rear lavatory R",
+      "Rear lavatory R door handle",
+      "Rear lavatory R door seam"
+    ],
+    "export": {
+      "vertices": 135180,
+      "triangles": 231500
+    }
+  },
+  {
+    "cabin": "test",
+    "moved": [],
+    "export": {
+      "note": "Test cabin already clear; source and OBJ retained"
+    }
+  }
+]

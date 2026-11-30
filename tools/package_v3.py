@@ -4,7 +4,7 @@ from PIL import Image
 R=pathlib.Path(__file__).resolve().parents[1]
 def write(p,d):
  p=R/p;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf8')
-write(pathlib.Path('pack.mcmeta'),{'pack':{'pack_format':22,'description':'COMAC C919 / MTR 4.0.5 / 8 liveries + distinct cabins'}})
+write(pathlib.Path('pack.mcmeta'),{'pack':{'pack_format':22,'supported_formats':{'min_inclusive':6,'max_inclusive':46},'description':'COMAC C919 / MTR 4.0.5 / 8 liveries + distinct cabins'}})
 write(pathlib.Path('assets/c919/properties/positions.json'),{'positionDefinitions':[{'name':'main','positions':[{}]}]})
 def part(names,stage='EXTERIOR',**kw):return dict({'names':names,'positionDefinitions':['main'],'condition':'NORMAL','renderStage':stage,'type':'NORMAL'},**kw)
 parts=[part(['exterior']),part(['glass'],'ALWAYS_ON_LIGHT'),part(['lights'],'ALWAYS_ON_LIGHT'),part(['beacon'],'ALWAYS_ON_LIGHT',flashOnTime=500,flashOffTime=1000)]

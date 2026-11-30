@@ -20,7 +20,9 @@ foreach ($cabinSpec in @('cea164','cca158','csn164','test')) {
  Invoke-CheckedBlender -BlenderArgs @('-b','-t','8','--python','tools/finalize_sources.py','--',$cabinSpec) -LogPath "previews/finalize_$cabinSpec.log"
  $sceneAsset = if ($cabinSpec -eq 'cea164') {'source/C919.blend'} else {"source/C919_$cabinSpec.blend"}
  Invoke-CheckedBlender -BlenderArgs @('-b',$sceneAsset,'-t','8','--python','tools/check_geometry.py') -LogPath "previews/check_$cabinSpec.log"
+ Invoke-CheckedBlender -BlenderArgs @('-b',$sceneAsset,'-t','8','--python','tools/check_entry_clearance.py') -LogPath "previews/entry_check_$cabinSpec.log"
 }
+Invoke-CheckedBlender -BlenderArgs @('-b','-t','8','--python','tools/check_floor_closure.py') -LogPath 'previews/floor_closure.log'
 Invoke-CheckedBlender -BlenderArgs @('-b','source/C919.blend','-t','8','--python','tools/check_visibility.py') -LogPath 'previews/visibility_check.log'
 Invoke-CheckedBlender -BlenderArgs @('-b','source/C919.blend','-t','8','--python','tools/check_wing_attachments.py') -LogPath 'previews/wing_check.log'
 & $Python tools/package_v3.py

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "Offline validation; no MTR3 client/OpenGL test",
+  "liveries": 8,
+  "byte_identical_assets": 14,
+  "archives": [
+    "C919-MTR3-NTE.zip",
+    "C919-MTR4.zip"
+  ],
+  "mtr3_mc": [
+    "1.17.1",
+    "1.18.2",
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20.1"
+  ]
+}

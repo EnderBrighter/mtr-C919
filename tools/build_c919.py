@@ -380,7 +380,9 @@ for row in range(27 if CABIN=='cca158' else 28):
   rod(tag+' support',(x-width*.45,yy+.05,3.79),(x+width*.45,yy+.05,3.79),.027,'metal',8,'interior')
 # Galley / lavatory arrangement follows the manual's front left lav, front right galley,
 # rear twin lavatories and aft transverse galley. Leave the doorway vestibules clear.
-for x,st,w,dep,name in [(-1.08,3.6,1.10,1.5,'Forward lavatory'),(1.05,3.5,1.20,1.6,'Forward galley'),(-1.08,30.75,1.10,1.1,'Rear lavatory L'),(1.08,30.75,1.10,1.1,'Rear lavatory R')]:
+# The rear door aperture is station 31.05--32.05. Keep the lavatory body,
+# door and handle ahead of it, with clearance from the last seat row too.
+for x,st,w,dep,name in [(-1.08,3.6,1.10,1.5,'Forward lavatory'),(1.05,3.5,1.20,1.6,'Forward galley'),(-1.08,30.25,1.10,1.1,'Rear lavatory L'),(1.08,30.25,1.10,1.1,'Rear lavatory R')]:
  box(name,(x,st-19.45,4.32),(w,dep,1.72),'cream','interior')
  box(name+' door seam',(x,st-19.45+dep/2+.012,4.31),(w*.75,.025,1.60),'white','interior')
  box(name+' door handle',(x+.25,st-19.45+dep/2+.03,4.25),(.035,.035,.15),'metal','interior')
@@ -459,9 +461,15 @@ for o in objects:
    pt=M@vert.co;station=pt.y+19.45;rx,rz,cz=shape(station);rz-=.055;rx-=.055
    pt.z=max(cz-rz+.002,min(cz+rz-.002,pt.z));limit=rx*math.sqrt(max(0,1-((pt.z-cz)/rz)**2))
    pt.x=max(-limit,min(limit,pt.x));vert.co=I@pt
+# Replace the provisional deck after fitting furniture, using the actual lining.
+# Include cockpit-side flooring, end caps, and fixed below-deck door sills.
+from cabin_floor import replace_floor_and_sills
+old_floor=bpy.data.objects['Segmented cabin floor'];objects.remove(old_floor)
+objects.extend(replace_floor_and_sills(scene,palette,mat))
 # Recalculate normals while preserving intentionally two-sided cockpit faces.
 for o in objects:
  if o.name=='Cabin sidewalls':continue
+ if o.name.startswith(('Segmented cabin floor','Fixed doorway sill')):continue
  bm=bmesh.new();bm.from_mesh(o.data);bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.to_mesh(o.data);bm.free()
 # Open surfaces have no enclosed volume: generic recalculation can orient them
 # inward. Enforce their intended facing explicitly, after the generic pass.

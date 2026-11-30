@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "scope": "Closed edges and front-facing geometric rays; not in-game acceptance",
+  "cabins": [
+    {
+      "cabin": "cea164",
+      "original_missing_floor_reproduced": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "scope": "Closed edges and front-facing geometric rays; not in-game acceptance",
+  "cabins": [
+    {
+      "cabin": "cea164",
+      "closed_meshes": {
+        "Segmented cabin floor": 4084,
+        "Fixed doorway sill left_front": 68,
+        "Fixed doorway sill right_front": 68
+      },
+      "culling_aware_rays": 47,
+      "status": "PASS"
+    },
+    {
+      "cabin": "cca158",
+      "closed_meshes": {
+        "Segmented cabin floor": 4084,
+        "Fixed doorway sill left_front": 68,
+        "Fixed doorway sill right_front": 68
+      },
+      "culling_aware_rays": 47,
+      "status": "PASS"
+    },
+    {
+      "cabin": "csn164",
+      "closed_meshes": {
+        "Segmented cabin floor": 4084,
+        "Fixed doorway sill left_front": 68,
+        "Fixed doorway sill right_front": 68
+      },
+      "culling_aware_rays": 47,
+      "status": "PASS"
+    },
+    {
+      "cabin": "test",
+      "closed_meshes": {
+        "Segmented cabin floor": 4084,
+        "Fixed doorway sill left_front": 68,
+        "Fixed doorway sill right_front": 68
+      },
+      "culling_aware_rays": 47,
+      "status": "PASS"
+    }
+  ]
+}

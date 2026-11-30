@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "NTE 0.5.2 bytecode and offline script tests; water appearance requires in-game retest",
+  "nte_sha256": "987bee375a66e3d01c53750bf48fde873515398cb83fefd5c74fae891d3ab472",
+  "root_cause_evidence": "exteriortranslucent enables alpha blending but retains default writeDepthBuf=true; MaterialProp passes this flag to depthMask",
+  "change": "copy glass mesh materials; disable writeDepthBuf before upload; preserve entity_translucent shader, UV, texture and lighting",
+  "affected_parts": [
+    "glass"
+  ],
+  "unaffected_parts": "opaque airframe, cabins, doors, lights and landing gear retain depth writes",
+  "render_path": "NTE optimized OpenGL, with shaders off and translucentSort disabled",
+  "limitation": "NTE sorted/Blaze path chooses its own RenderType and does not use this depth flag",
+  "checks": [
+    "8 liveries / 384 door-route states PASS",
+    "glass-only material depth regression PASS",
+    "NTE bundled Rhino compile PASS"
+  ],
+  "mtr4_unchanged": true
+}

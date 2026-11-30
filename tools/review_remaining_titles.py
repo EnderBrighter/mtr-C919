@@ -43,7 +43,7 @@ for key,raw in layout.items():
   a=fields['cn'];e=fields['en'];assert a[0]+a[3]<=e[0] or e[0]+e[3]<=a[0]
  report['schemes'][key]={'reference':data['reference'],'placements':fields,'window_positions':{k:[round((v[0]-6.56)/.56+1,2),round((v[0]+v[3]-6.56)/.56+1,2)] for k,v in fields.items()},'notes':data['notes']}
 # Preserve the two schemes already refined in the preceding user turns.
-with zipfile.ZipFile(R/'dist/C919-MTR4-1.20.4.zip') as z:
+with zipfile.ZipFile(R/'dist/C919-MTR4.zip') as z:
  for key in ['csn_gba','yangtze']:
   rel=f'assets/c919/models/{key}.png';equal=z.read(rel)==(R/rel).read_bytes();assert equal,key
   report.setdefault('previously_refined_textures_unchanged',{})[key]=equal

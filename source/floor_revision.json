@@ -1,0 +1,78 @@
+[
+  {
+    "cabin": "cea164",
+    "added": [
+      "Segmented cabin floor",
+      "Segmented cabin floor back face",
+      "Fixed doorway sill left_front",
+      "Fixed doorway sill left_front back face",
+      "Fixed doorway sill left_front finish",
+      "Fixed doorway sill left_front finish back face",
+      "Fixed doorway sill right_front",
+      "Fixed doorway sill right_front back face",
+      "Fixed doorway sill right_front finish",
+      "Fixed doorway sill right_front finish back face"
+    ],
+    "export": {
+      "vertices": 139148,
+      "triangles": 239436
+    }
+  },
+  {
+    "cabin": "cca158",
+    "added": [
+      "Segmented cabin floor",
+      "Segmented cabin floor back face",
+      "Fixed doorway sill left_front",
+      "Fixed doorway sill left_front back face",
+      "Fixed doorway sill left_front finish",
+      "Fixed doorway sill left_front finish back face",
+      "Fixed doorway sill right_front",
+      "Fixed doorway sill right_front back face",
+      "Fixed doorway sill right_front finish",
+      "Fixed doorway sill right_front finish back face"
+    ],
+    "export": {
+      "vertices": 136508,
+      "triangles": 234444
+    }
+  },
+  {
+    "cabin": "csn164",
+    "added": [
+      "Segmented cabin floor",
+      "Segmented cabin floor back face",
+      "Fixed doorway sill left_front",
+      "Fixed doorway sill left_front back face",
+      "Fixed doorway sill left_front finish",
+      "Fixed doorway sill left_front finish back face",
+      "Fixed doorway sill right_front",
+      "Fixed doorway sill right_front back face",
+      "Fixed doorway sill right_front finish",
+      "Fixed doorway sill right_front finish back face"
+    ],
+    "export": {
+      "vertices": 139148,
+      "triangles": 239436
+    }
+  },
+  {
+    "cabin": "test",
+    "added": [
+      "Segmented cabin floor",
+      "Segmented cabin floor back face",
+      "Fixed doorway sill left_front",
+      "Fixed doorway sill left_front back face",
+      "Fixed doorway sill left_front finish",
+      "Fixed doorway sill left_front finish back face",
+      "Fixed doorway sill right_front",
+      "Fixed doorway sill right_front back face",
+      "Fixed doorway sill right_front finish",
+      "Fixed doorway sill right_front finish back face"
+    ],
+    "export": {
+      "vertices": 64436,
+      "triangles": 98460
+    }
+  }
+]

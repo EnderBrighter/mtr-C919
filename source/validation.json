@@ -11,8 +11,8 @@
   },
   "models": {
     "c919.obj": {
-      "vertices": 411712,
-      "triangles": 204526,
+      "vertices": 452880,
+      "triangles": 242924,
       "groups": [
         "beacon",
         "door_left_aft",
@@ -38,8 +38,8 @@
       }
     },
     "cabin_cca158.obj": {
-      "vertices": 132540,
-      "triangles": 226508,
+      "vertices": 136508,
+      "triangles": 234444,
       "groups": [
         "cabin_lights",
         "interior"
@@ -58,8 +58,8 @@
       }
     },
     "cabin_cea164.obj": {
-      "vertices": 135180,
-      "triangles": 231500,
+      "vertices": 139148,
+      "triangles": 239436,
       "groups": [
         "cabin_lights",
         "interior"
@@ -78,8 +78,8 @@
       }
     },
     "cabin_csn164.obj": {
-      "vertices": 135180,
-      "triangles": 231500,
+      "vertices": 139148,
+      "triangles": 239436,
       "groups": [
         "cabin_lights",
         "interior"
@@ -98,8 +98,8 @@
       }
     },
     "cabin_test.obj": {
-      "vertices": 60468,
-      "triangles": 90524,
+      "vertices": 64436,
+      "triangles": 98460,
       "groups": [
         "cabin_lights",
         "interior"

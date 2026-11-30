@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "supported_formats": {
+      "min_inclusive": 6,
+      "max_inclusive": 15
+    },
+    "description": "COMAC C919 / MTR 3.2.2 + NTE 0.5.2 / 8 liveries"
+  }
+}

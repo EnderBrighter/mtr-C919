@@ -8,8 +8,6 @@
 
 - MTR3：Minecraft Java 1.17.1、1.18.2、1.19.2、1.19.3、1.19.4、1.20.1；MTR 3.2.2 系列＋NTE 0.5.2。
 - MTR4：Minecraft Java 1.16.5、1.17.1、1.18.2、1.19.2、1.19.4、1.20.1、1.20.4；MTR 4.0.5。
-- MTR4 测试版：Minecraft Java 1.21.1、1.21.4；MTR 4.1 测试版。
-- Fabric / Forge / NeoForge，按模组对应版本选择。
 
 ## 涂装列表
 

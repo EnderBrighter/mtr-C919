@@ -1,0 +1,26 @@
+{
+  "status": "photo-based vector revision",
+  "reference": "references/user/B-658W_Planespotters_1977109_Yaxaii.jpg",
+  "reference_crop": [
+    685,
+    435,
+    955,
+    515
+  ],
+  "source_svg": "references/branding/gba_vector/rear_mascot_waves_redrawn.svg",
+  "replaces": "straight rear turquoise belt and overly flat lower ribbons",
+  "changes": [
+    "navy edge lifted behind pink mascot",
+    "tapered cyan boundary under skyline",
+    "pale crest between mascots",
+    "lower broad ribbon rising then dipping toward white mascot",
+    "connected to aft-door breaking crests"
+  ],
+  "scope": "both body sides, aft of station 18 m",
+  "verification": [
+    "side renders",
+    "both low rear views",
+    "before/after board"
+  ],
+  "limitations": "manual curve fitting from perspective photographs; no in-game test"
+}

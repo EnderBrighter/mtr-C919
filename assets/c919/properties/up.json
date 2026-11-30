@@ -1,0 +1,90 @@
+{
+  "modelYOffset": 0,
+  "parts": [
+    {
+      "names": [
+        "exterior"
+      ],
+      "renderStage": "EXTERIOR",
+      "positionDefinitions": [
+        "main"
+      ],
+      "type": "NORMAL",
+      "condition": "NORMAL"
+    },
+    {
+      "names": [
+        "interior"
+      ],
+      "renderStage": "INTERIOR",
+      "positionDefinitions": [
+        "main"
+      ],
+      "type": "NORMAL",
+      "condition": "NORMAL"
+    },
+    {
+      "names": [
+        "glass"
+      ],
+      "renderStage": "INTERIOR_TRANSLUCENT",
+      "positionDefinitions": [
+        "main"
+      ],
+      "type": "NORMAL",
+      "condition": "NORMAL"
+    },
+    {
+      "names": [
+        "lights"
+      ],
+      "renderStage": "ALWAYS_ON_LIGHT",
+      "positionDefinitions": [
+        "main"
+      ],
+      "type": "NORMAL",
+      "condition": "NORMAL"
+    },
+    {
+      "names": [
+        "beacon"
+      ],
+      "renderStage": "ALWAYS_ON_LIGHT",
+      "flashOnTime": 500,
+      "flashOffTime": 1000,
+      "positionDefinitions": [
+        "main"
+      ],
+      "type": "NORMAL",
+      "condition": "NORMAL"
+    },
+    {
+      "names": [
+        "door_left"
+      ],
+      "renderStage": "EXTERIOR",
+      "doorXMultiplier": 6,
+      "doorZMultiplier": 16,
+      "doorAnimationType": "PLUG_SLOW",
+      "positionDefinitions": [
+        "main"
+      ],
+      "type": "NORMAL",
+      "condition": "NORMAL"
+    },
+    {
+      "names": [
+        "door_right"
+      ],
+      "renderStage": "EXTERIOR",
+      "doorXMultiplier": -6,
+      "doorZMultiplier": 16,
+      "doorAnimationType": "PLUG_SLOW",
+      "positionDefinitions": [
+        "main"
+      ],
+      "type": "NORMAL",
+      "condition": "NORMAL"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "scope": "Static asset and resource-reference validation; not an in-game test",
+  "vehicles": 8,
+  "external_schemes": 8,
+  "cabin_palette_combinations": 8,
+  "body_dimensions_measured_m": {
+    "span": 35.8,
+    "height": 11.95,
+    "length": 38.900002
+  },
+  "models": {
+    "c919.obj": {
+      "vertices": 411712,
+      "triangles": 204526,
+      "groups": [
+        "beacon",
+        "door_left_aft",
+        "door_left_front",
+        "door_right_aft",
+        "door_right_front",
+        "exterior",
+        "gear",
+        "glass",
+        "lights"
+      ],
+      "bounds_obj_y_up": {
+        "min": [
+          -17.9,
+          0.0,
+          -19.450001
+        ],
+        "max": [
+          17.9,
+          11.95,
+          19.450001
+        ]
+      }
+    },
+    "cabin_cca158.obj": {
+      "vertices": 132540,
+      "triangles": 226508,
+      "groups": [
+        "cabin_lights",
+        "interior"
+      ],
+      "bounds_obj_y_up": {
+        "min": [
+          -1.968462,
+          1.87755,
+          -19.450001
+        ],
+        "max": [
+          1.968462,
+          5.906072,
+          19.450001
+        ]
+      }
+    },
+    "cabin_cea164.obj": {
+      "vertices": 135180,
+      "triangles": 231500,
+      "groups": [
+        "cabin_lights",
+        "interior"
+      ],
+      "bounds_obj_y_up": {
+        "min": [
+          -1.968462,
+          1.87755,
+          -19.450001
+        ],
+        "max": [
+          1.968462,
+          5.906072,
+          19.450001
+        ]
+      }
+    },
+    "cabin_csn164.obj": {
+      "vertices": 135180,
+      "triangles": 231500,
+      "groups": [
+        "cabin_lights",
+        "interior"
+      ],
+      "bounds_obj_y_up": {
+        "min": [
+          -1.968462,
+          1.87755,
+          -19.450001
+        ],
+        "max": [
+          1.968462,
+          5.906072,
+          19.450001
+        ]
+      }
+    },
+    "cabin_test.obj": {
+      "vertices": 60468,
+      "triangles": 90524,
+      "groups": [
+        "cabin_lights",
+        "interior"
+      ],
+      "bounds_obj_y_up": {
+        "min": [
+          -1.968462,
+          1.87755,
+          -19.450001
+        ],
+        "max": [
+          1.968462,
+          5.906072,
+          19.450001
+        ]
+      }
+    }
+  }
+}

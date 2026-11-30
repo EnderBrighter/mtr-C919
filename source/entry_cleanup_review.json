@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "vehicles": 8,
+  "removed": "c919_csn_new",
+  "former_variant_shared_model_resources": true,
+  "former_variant_exterior_difference_pixels_excluding_registration": 0,
+  "former_variant_difference": "interior palette and omitted registration; same cabin mesh",
+  "comac_white_red_registration_pixels_per_side": [
+    2014,
+    2014
+  ],
+  "suparna_display_name": "金鹏"
+}

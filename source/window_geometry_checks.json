@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "oval_window_count": 86,
+  "frame_corner_rays": 24,
+  "door_inner_handles": 4,
+  "cockpit_partition": true,
+  "scope": "Mesh and group checks; no in-game transparency acceptance"
+}

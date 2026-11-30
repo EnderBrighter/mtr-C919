@@ -1,0 +1,27 @@
+{
+  "cabin": "cca158",
+  "cabin_mesh": {
+    "vertices": 132540,
+    "triangles": 226508
+  },
+  "objects": 3424,
+  "groups": [
+    "beacon",
+    "cabin_lights",
+    "door_left_aft",
+    "door_left_front",
+    "door_right_aft",
+    "door_right_front",
+    "exterior",
+    "gear",
+    "glass",
+    "interior",
+    "lights"
+  ],
+  "dimensions_m": {
+    "length": 38.9,
+    "span": 35.8,
+    "height": 11.95
+  },
+  "seats": 158
+}

@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "method": "photo windows numbered 1-16, compared with actual model window pitch and exits",
+  "window_1_centre_m": 6.56,
+  "window_pitch_m": 0.56,
+  "emergency_exit_leading_edges_m": [
+    15.3,
+    16.25
+  ],
+  "gba_cn_span_m": [
+    5.96,
+    9.64
+  ],
+  "gba_en_span_m": [
+    11.5,
+    15.1
+  ],
+  "gba_en_end_clearance_before_exit_m": 0.2,
+  "suparna_cn_span_m": [
+    6.3,
+    9.55
+  ],
+  "suparna_en_span_m": [
+    9.8,
+    15.35
+  ],
+  "sources": {
+    "csn": "existing csn_full.svg corporate vector, optical italic shear",
+    "suparna_cn": "fitted larger flat corporate logo from official PDF",
+    "suparna_en": "Arial Bold Italic glyph outlines"
+  },
+  "limitations": "Photo perspective and manual landmark reading; station precision does not imply factory paint-plan accuracy"
+}

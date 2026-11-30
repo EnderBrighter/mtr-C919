@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "scope": "Geometry only; Derivative II Preview Verification 16 in-game retest pending; other shaders unverified",
+  "door_sweep": [],
+  "window_bezels": 86,
+  "quads_per_bezel": 288,
+  "full_aircraft_linkage_simulation": false,
+  "all_shaders_compatible": false,
+  "cabin": "test"
+}

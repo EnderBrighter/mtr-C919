@@ -1,0 +1,23 @@
+{
+  "vertices": 194468,
+  "triangles": 217065,
+  "objects": 2425,
+  "groups": [
+    "beacon",
+    "door_left_aft",
+    "door_left_front",
+    "door_right_aft",
+    "door_right_front",
+    "exterior",
+    "gear",
+    "glass",
+    "interior",
+    "lights"
+  ],
+  "dimensions_m": {
+    "length": 38.9,
+    "span": 35.8,
+    "height": 11.95
+  },
+  "seats": 164
+}

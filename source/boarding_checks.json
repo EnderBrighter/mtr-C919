@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "scope": "Local MTR 4.0.5 bytecode audit and movement regression; in-game retest pending",
+  "doorway_checks": 32,
+  "vehicles": [
+    {
+      "vehicle": "c919_cea",
+      "doors": 4,
+      "platform_y": 3.0,
+      "feet_y_after_boarding": 3.45,
+      "old_lift_and_loss_reproduced": true
+    },
+    {
+      "vehicle": "c919_cca",
+      "doors": 4,
+      "platform_y": 3.0,
+      "feet_y_after_boarding": 3.45,
+      "old_lift_and_loss_reproduced": true
+    },
+    {
+      "vehicle": "c919_csn",
+      "doors": 4,
+      "platform_y": 3.0,
+      "feet_y_after_boarding": 3.45,
+      "old_lift_and_loss_reproduced": true
+    },
+    {
+      "vehicle": "c919_comac",
+      "doors": 4,
+      "platform_y": 3.0,
+      "feet_y_after_boarding": 3.45,
+      "old_lift_and_loss_reproduced": true
+    },
+    {
+      "vehicle": "c919_comac_white",
+      "doors": 4,
+      "platform_y": 3.0,
+      "feet_y_after_boarding": 3.45,
+      "old_lift_and_loss_reproduced": true
+    },
+    {
+      "vehicle": "c919_comac_express",
+      "doors": 4,
+      "platform_y": 3.0,
+      "feet_y_after_boarding": 3.45,
+      "old_lift_and_loss_reproduced": true
+    },
+    {
+      "vehicle": "c919_csn_gba",
+      "doors": 4,
+      "platform_y": 3.0,
+      "feet_y_after_boarding": 3.45,
+      "old_lift_and_loss_reproduced": true
+    },
+    {
+      "vehicle": "c919_yangtze",
+      "doors": 4,
+      "platform_y": 3.0,
+      "feet_y_after_boarding": 3.45,
+      "old_lift_and_loss_reproduced": true
+    }
+  ],
+  "collision_sha256": "0c2471fc87423a2168b831f6d569e2cc075d113652aff060a5e6436f35e70aec"
+}

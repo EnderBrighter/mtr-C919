@@ -1,0 +1,25 @@
+Compiled from "OptimizedModelWrapper.java"
+public final class org.mtr.mod.resource.OptimizedModelWrapper$ObjModelWrapper {
+  public final org.mtr.mapping.mapper.OptimizedModel$ObjModel objModel;
+
+  public org.mtr.mod.resource.OptimizedModelWrapper$ObjModelWrapper(org.mtr.mapping.mapper.OptimizedModel$ObjModel);
+    Code:
+       0: aload_0
+       1: invokespecial #23                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #25                 // Field objModel:Lorg/mtr/mapping/mapper/OptimizedModel$ObjModel;
+       9: return
+
+  public void addTransformation(org.mtr.mapping.mapper.OptimizedModel$ShaderType, double, double, double, boolean);
+    Code:
+       0: aload_0
+       1: getfield      #25                 // Field objModel:Lorg/mtr/mapping/mapper/OptimizedModel$ObjModel;
+       4: aload_1
+       5: dload_2
+       6: dload         4
+       8: dload         6
+      10: iload         8
+      12: invokevirtual #36                 // Method org/mtr/mapping/mapper/OptimizedModel$ObjModel.addTransformation:(Lorg/mtr/mapping/mapper/OptimizedModel$ShaderType;DDDZ)V
+      15: return
+}

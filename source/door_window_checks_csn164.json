@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "scope": "Geometry only; Derivative II Preview Verification 16 in-game retest pending; other shaders unverified",
+  "door_sweep": [
+    {
+      "door": "door_left_front",
+      "samples": 101,
+      "bin_triangle_intersections": 0
+    },
+    {
+      "door": "door_left_aft",
+      "samples": 101,
+      "bin_triangle_intersections": 0
+    },
+    {
+      "door": "door_right_front",
+      "samples": 101,
+      "bin_triangle_intersections": 0
+    },
+    {
+      "door": "door_right_aft",
+      "samples": 101,
+      "bin_triangle_intersections": 0
+    }
+  ],
+  "window_bezels": 86,
+  "quads_per_bezel": 288,
+  "full_aircraft_linkage_simulation": false,
+  "all_shaders_compatible": false,
+  "cabin": "csn164"
+}

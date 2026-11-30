@@ -1,0 +1,683 @@
+Compiled from "DoorAnimationType.java"
+public final class org.mtr.mod.resource.DoorAnimationType extends java.lang.Enum<org.mtr.mod.resource.DoorAnimationType> {
+  public static final org.mtr.mod.resource.DoorAnimationType STANDARD;
+
+  public static final org.mtr.mod.resource.DoorAnimationType STANDARD_SLOW;
+
+  public static final org.mtr.mod.resource.DoorAnimationType CONSTANT;
+
+  public static final org.mtr.mod.resource.DoorAnimationType PLUG_FAST;
+
+  public static final org.mtr.mod.resource.DoorAnimationType PLUG_SLOW;
+
+  public static final org.mtr.mod.resource.DoorAnimationType PLUG_SLOW_2;
+
+  public static final org.mtr.mod.resource.DoorAnimationType PLUG_SLOW_3;
+
+  public static final org.mtr.mod.resource.DoorAnimationType BOUNCY_1;
+
+  public static final org.mtr.mod.resource.DoorAnimationType BOUNCY_2;
+
+  public static final org.mtr.mod.resource.DoorAnimationType MLR;
+
+  public static final org.mtr.mod.resource.DoorAnimationType R179;
+
+  public static final org.mtr.mod.resource.DoorAnimationType R211;
+
+  private static final org.mtr.mod.resource.DoorAnimationType[] $VALUES;
+
+  public static org.mtr.mod.resource.DoorAnimationType[] values();
+    Code:
+       0: getstatic     #27                 // Field $VALUES:[Lorg/mtr/mod/resource/DoorAnimationType;
+       3: invokevirtual #32                 // Method "[Lorg/mtr/mod/resource/DoorAnimationType;".clone:()Ljava/lang/Object;
+       6: checkcast     #28                 // class "[Lorg/mtr/mod/resource/DoorAnimationType;"
+       9: areturn
+
+  public static org.mtr.mod.resource.DoorAnimationType valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class org/mtr/mod/resource/DoorAnimationType
+       2: aload_0
+       3: invokestatic  #38                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class org/mtr/mod/resource/DoorAnimationType
+       9: areturn
+
+  private org.mtr.mod.resource.DoorAnimationType();
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #44                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: return
+
+  public double getDoorAnimationX(double, boolean, double);
+    Code:
+       0: dload_1
+       1: dconst_0
+       2: dcmpl
+       3: ifne          10
+       6: dconst_0
+       7: goto          35
+      10: aload_0
+      11: dload_1
+      12: invokestatic  #56                 // Method java/lang/Math.abs:(D)D
+      15: dload         4
+      17: invokevirtual #60                 // Method getDoorAnimationXAbsolute:(DD)D
+      20: iload_3
+      21: ifeq          28
+      24: iconst_m1
+      25: goto          29
+      28: iconst_1
+      29: i2d
+      30: dload_1
+      31: dmul
+      32: invokestatic  #63                 // Method java/lang/Math.copySign:(DD)D
+      35: dreturn
+
+  public double getDoorAnimationZ(double, boolean, double, boolean);
+    Code:
+       0: dload_1
+       1: dconst_0
+       2: dcmpl
+       3: ifne          10
+       6: dconst_0
+       7: goto          37
+      10: aload_0
+      11: dload_1
+      12: invokestatic  #56                 // Method java/lang/Math.abs:(D)D
+      15: dload         4
+      17: iload         6
+      19: invokevirtual #72                 // Method getDoorAnimationZAbsolute:(DDZ)D
+      22: iload_3
+      23: ifeq          30
+      26: iconst_m1
+      27: goto          31
+      30: iconst_1
+      31: i2d
+      32: dload_1
+      33: dmul
+      34: invokestatic  #63                 // Method java/lang/Math.copySign:(DD)D
+      37: dreturn
+
+  private double getDoorAnimationXAbsolute(double, double);
+    Code:
+       0: getstatic     #76                 // Field org/mtr/mod/resource/DoorAnimationType$1.$SwitchMap$org$mtr$mod$resource$DoorAnimationType:[I
+       3: aload_0
+       4: invokevirtual #80                 // Method ordinal:()I
+       7: iaload
+       8: tableswitch   { // 1 to 4
+                     1: 40
+                     2: 40
+                     3: 40
+                     4: 68
+               default: 85
+          }
+      40: dload_3
+      41: ldc2_w        #81                 // double 0.05d
+      44: dcmpg
+      45: ifge          62
+      48: dload_3
+      49: ldc2_w        #83                 // double 20.0d
+      52: dmul
+      53: dload_1
+      54: dmul
+      55: ldc2_w        #81                 // double 0.05d
+      58: dadd
+      59: goto          67
+      62: dload_1
+      63: ldc2_w        #81                 // double 0.05d
+      66: dadd
+      67: dreturn
+      68: ldc2_w        #81                 // double 0.05d
+      71: dload_1
+      72: ldc2_w        #81                 // double 0.05d
+      75: dadd
+      76: dconst_0
+      77: ldc2_w        #85                 // double 0.1d
+      80: dload_3
+      81: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+      84: dreturn
+      85: dconst_0
+      86: dreturn
+
+  private double getDoorAnimationZAbsolute(double, double, boolean);
+    Code:
+       0: getstatic     #76                 // Field org/mtr/mod/resource/DoorAnimationType$1.$SwitchMap$org$mtr$mod$resource$DoorAnimationType:[I
+       3: aload_0
+       4: invokevirtual #80                 // Method ordinal:()I
+       7: iaload
+       8: tableswitch   { // 1 to 11
+                     1: 81
+                     2: 161
+                     3: 175
+                     4: 95
+                     5: 68
+                     6: 187
+                     7: 302
+                     8: 415
+                     9: 534
+                    10: 626
+                    11: 658
+               default: 705
+          }
+      68: dload_1
+      69: dload_3
+      70: ldc2_w        #92                 // double 0.5d
+      73: ddiv
+      74: dconst_0
+      75: dconst_1
+      76: invokestatic  #99                 // InterfaceMethod org/mtr/core/tool/Utilities.clamp:(DDD)D
+      79: dmul
+      80: dreturn
+      81: dload_1
+      82: dneg
+      83: dload_1
+      84: ldc2_w        #100                // double -0.5d
+      87: ldc2_w        #92                 // double 0.5d
+      90: dload_3
+      91: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+      94: dreturn
+      95: iload         5
+      97: ifeq          113
+     100: dconst_0
+     101: dload_1
+     102: ldc2_w        #81                 // double 0.05d
+     105: ldc2_w        #92                 // double 0.5d
+     108: dload_3
+     109: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     112: dreturn
+     113: dload_3
+     114: ldc2_w        #92                 // double 0.5d
+     117: dcmpl
+     118: ifle          134
+     121: ldc2_w        #102                // double 2.0d
+     124: dload_1
+     125: ldc2_w        #92                 // double 0.5d
+     128: dconst_1
+     129: dload_3
+     130: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     133: dreturn
+     134: dload_3
+     135: ldc2_w        #104                // double 0.3d
+     138: dcmpg
+     139: ifge          157
+     142: dconst_0
+     143: ldc2_w        #102                // double 2.0d
+     146: ldc2_w        #81                 // double 0.05d
+     149: ldc2_w        #104                // double 0.3d
+     152: dload_3
+     153: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     156: dreturn
+     157: ldc2_w        #102                // double 2.0d
+     160: dreturn
+     161: dload_1
+     162: dneg
+     163: dload_1
+     164: ldc2_w        #106                // double -0.75d
+     167: ldc2_w        #108                // double 0.75d
+     170: dload_3
+     171: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     174: dreturn
+     175: dload_1
+     176: dneg
+     177: dload_1
+     178: ldc2_w        #110                // double -1.0d
+     181: dconst_1
+     182: dload_3
+     183: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     186: dreturn
+     187: iload         5
+     189: ifeq          237
+     192: dload_3
+     193: ldc2_w        #112                // double 0.4d
+     196: dcmpl
+     197: ifle          219
+     200: dload_1
+     201: dconst_1
+     202: dsub
+     203: dload_1
+     204: ldc2_w        #92                 // double 0.5d
+     207: dsub
+     208: ldc2_w        #112                // double 0.4d
+     211: ldc2_w        #92                 // double 0.5d
+     214: dload_3
+     215: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     218: dreturn
+     219: dload_1
+     220: dneg
+     221: dconst_1
+     222: dadd
+     223: dload_1
+     224: dconst_1
+     225: dsub
+     226: ldc2_w        #114                // double -0.4d
+     229: ldc2_w        #112                // double 0.4d
+     232: dload_3
+     233: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     236: dreturn
+     237: dload_3
+     238: ldc2_w        #116                // double 0.2d
+     241: dcmpl
+     242: ifle          262
+     245: dconst_1
+     246: dload_1
+     247: ldc2_w        #92                 // double 0.5d
+     250: dsub
+     251: ldc2_w        #116                // double 0.2d
+     254: ldc2_w        #92                 // double 0.5d
+     257: dload_3
+     258: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     261: dreturn
+     262: dload_3
+     263: ldc2_w        #85                 // double 0.1d
+     266: dcmpl
+     267: ifle          285
+     270: ldc2_w        #118                // double 1.5d
+     273: dconst_1
+     274: ldc2_w        #85                 // double 0.1d
+     277: ldc2_w        #116                // double 0.2d
+     280: dload_3
+     281: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     284: dreturn
+     285: ldc2_w        #120                // double -1.5d
+     288: ldc2_w        #118                // double 1.5d
+     291: ldc2_w        #122                // double -0.1d
+     294: ldc2_w        #85                 // double 0.1d
+     297: dload_3
+     298: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     301: dreturn
+     302: iload         5
+     304: ifeq          354
+     307: dload_3
+     308: ldc2_w        #112                // double 0.4d
+     311: dcmpl
+     312: ifle          332
+     315: dload_1
+     316: ldc2_w        #92                 // double 0.5d
+     319: dsub
+     320: dload_1
+     321: ldc2_w        #112                // double 0.4d
+     324: ldc2_w        #92                 // double 0.5d
+     327: dload_3
+     328: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     331: dreturn
+     332: dload_1
+     333: dneg
+     334: ldc2_w        #92                 // double 0.5d
+     337: dadd
+     338: dload_1
+     339: ldc2_w        #92                 // double 0.5d
+     342: dsub
+     343: ldc2_w        #114                // double -0.4d
+     346: ldc2_w        #112                // double 0.4d
+     349: dload_3
+     350: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     353: dreturn
+     354: dload_3
+     355: ldc2_w        #104                // double 0.3d
+     358: dcmpl
+     359: ifle          375
+     362: dconst_1
+     363: dload_1
+     364: ldc2_w        #104                // double 0.3d
+     367: ldc2_w        #92                 // double 0.5d
+     370: dload_3
+     371: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     374: dreturn
+     375: dload_3
+     376: ldc2_w        #85                 // double 0.1d
+     379: dcmpl
+     380: ifle          398
+     383: ldc2_w        #124                // double 3.0d
+     386: dconst_1
+     387: ldc2_w        #85                 // double 0.1d
+     390: ldc2_w        #104                // double 0.3d
+     393: dload_3
+     394: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     397: dreturn
+     398: ldc2_w        #126                // double -3.0d
+     401: ldc2_w        #124                // double 3.0d
+     404: ldc2_w        #122                // double -0.1d
+     407: ldc2_w        #85                 // double 0.1d
+     410: dload_3
+     411: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     414: dreturn
+     415: iload         5
+     417: ifeq          452
+     420: dload_3
+     421: ldc2_w        #116                // double 0.2d
+     424: dcmpg
+     425: ifge          430
+     428: dconst_0
+     429: dreturn
+     430: dload_3
+     431: ldc2_w        #128                // double 0.7d
+     434: dcmpl
+     435: ifle          440
+     438: dload_1
+     439: dreturn
+     440: dload_3
+     441: ldc2_w        #116                // double 0.2d
+     444: dsub
+     445: ldc2_w        #102                // double 2.0d
+     448: dmul
+     449: dload_1
+     450: dmul
+     451: dreturn
+     452: ldc2_w        #118                // double 1.5d
+     455: dstore        6
+     457: dload_3
+     458: ldc2_w        #130                // double 0.25d
+     461: dcmpl
+     462: ifle          487
+     465: dload_3
+     466: ldc2_w        #130                // double 0.25d
+     469: dsub
+     470: ldc2_w        #102                // double 2.0d
+     473: dmul
+     474: dload_1
+     475: dmul
+     476: ldc2_w        #118                // double 1.5d
+     479: dadd
+     480: dconst_1
+     481: dadd
+     482: dload_1
+     483: invokestatic  #134                // Method java/lang/Math.min:(DD)D
+     486: dreturn
+     487: dload_3
+     488: ldc2_w        #116                // double 0.2d
+     491: dcmpl
+     492: ifle          512
+     495: ldc2_w        #118                // double 1.5d
+     498: ldc2_w        #135                // double 3.5d
+     501: ldc2_w        #116                // double 0.2d
+     504: ldc2_w        #104                // double 0.3d
+     507: dload_3
+     508: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     511: dreturn
+     512: dload_3
+     513: ldc2_w        #85                 // double 0.1d
+     516: dcmpg
+     517: ifge          530
+     520: dload_3
+     521: ldc2_w        #85                 // double 0.1d
+     524: ddiv
+     525: ldc2_w        #118                // double 1.5d
+     528: dmul
+     529: dreturn
+     530: ldc2_w        #118                // double 1.5d
+     533: dreturn
+     534: iload         5
+     536: ifeq          584
+     539: dload_3
+     540: ldc2_w        #112                // double 0.4d
+     543: dcmpl
+     544: ifle          566
+     547: dload_1
+     548: dconst_1
+     549: dsub
+     550: dload_1
+     551: ldc2_w        #92                 // double 0.5d
+     554: dsub
+     555: ldc2_w        #112                // double 0.4d
+     558: ldc2_w        #137                // double 0.6d
+     561: dload_3
+     562: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     565: dreturn
+     566: dload_1
+     567: dneg
+     568: dconst_1
+     569: dadd
+     570: dload_1
+     571: dconst_1
+     572: dsub
+     573: ldc2_w        #114                // double -0.4d
+     576: ldc2_w        #112                // double 0.4d
+     579: dload_3
+     580: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     583: dreturn
+     584: dload_3
+     585: ldc2_w        #116                // double 0.2d
+     588: dcmpl
+     589: ifle          609
+     592: dconst_1
+     593: dload_1
+     594: ldc2_w        #92                 // double 0.5d
+     597: dsub
+     598: ldc2_w        #116                // double 0.2d
+     601: ldc2_w        #137                // double 0.6d
+     604: dload_3
+     605: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     608: dreturn
+     609: ldc2_w        #120                // double -1.5d
+     612: ldc2_w        #118                // double 1.5d
+     615: ldc2_w        #114                // double -0.4d
+     618: ldc2_w        #112                // double 0.4d
+     621: dload_3
+     622: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     625: dreturn
+     626: dload_3
+     627: ldc2_w        #116                // double 0.2d
+     630: dcmpg
+     631: ifge          636
+     634: dconst_0
+     635: dreturn
+     636: dload_3
+     637: ldc2_w        #128                // double 0.7d
+     640: dcmpl
+     641: ifle          646
+     644: dload_1
+     645: dreturn
+     646: dload_3
+     647: ldc2_w        #116                // double 0.2d
+     650: dsub
+     651: ldc2_w        #102                // double 2.0d
+     654: dmul
+     655: dload_1
+     656: dmul
+     657: dreturn
+     658: iload         5
+     660: ifne          705
+     663: dload_3
+     664: ldc2_w        #116                // double 0.2d
+     667: dcmpl
+     668: ifle          684
+     671: dconst_1
+     672: dload_1
+     673: ldc2_w        #116                // double 0.2d
+     676: ldc2_w        #92                 // double 0.5d
+     679: dload_3
+     680: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     683: dreturn
+     684: dload_3
+     685: ldc2_w        #85                 // double 0.1d
+     688: dcmpl
+     689: ifle          694
+     692: dconst_1
+     693: dreturn
+     694: dconst_0
+     695: dconst_1
+     696: dconst_0
+     697: ldc2_w        #85                 // double 0.1d
+     700: dload_3
+     701: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     704: dreturn
+     705: dconst_0
+     706: dload_1
+     707: dconst_0
+     708: ldc2_w        #92                 // double 0.5d
+     711: dload_3
+     712: invokestatic  #90                 // Method smoothEnds:(DDDDD)D
+     715: dreturn
+
+  private static double smoothEnds(double, double, double, double, double);
+    Code:
+       0: dload         8
+       2: dload         4
+       4: dcmpg
+       5: ifge          10
+       8: dload_0
+       9: dreturn
+      10: dload         8
+      12: dload         6
+      14: dcmpl
+      15: ifle          20
+      18: dload_2
+      19: dreturn
+      20: dload         6
+      22: dload         4
+      24: dsub
+      25: dstore        10
+      27: dload_2
+      28: dload_0
+      29: dsub
+      30: dstore        12
+      32: dload         12
+      34: dconst_1
+      35: ldc2_w        #144                // double 3.141592653589793d
+      38: dload         8
+      40: dload         4
+      42: dsub
+      43: dmul
+      44: dload         10
+      46: ddiv
+      47: invokestatic  #148                // Method java/lang/Math.cos:(D)D
+      50: dsub
+      51: dmul
+      52: ldc2_w        #102                // double 2.0d
+      55: ddiv
+      56: dload_0
+      57: dadd
+      58: dreturn
+
+  private static org.mtr.mod.resource.DoorAnimationType[] $values();
+    Code:
+       0: bipush        12
+       2: anewarray     #2                  // class org/mtr/mod/resource/DoorAnimationType
+       5: dup
+       6: iconst_0
+       7: getstatic     #153                // Field STANDARD:Lorg/mtr/mod/resource/DoorAnimationType;
+      10: aastore
+      11: dup
+      12: iconst_1
+      13: getstatic     #155                // Field STANDARD_SLOW:Lorg/mtr/mod/resource/DoorAnimationType;
+      16: aastore
+      17: dup
+      18: iconst_2
+      19: getstatic     #157                // Field CONSTANT:Lorg/mtr/mod/resource/DoorAnimationType;
+      22: aastore
+      23: dup
+      24: iconst_3
+      25: getstatic     #159                // Field PLUG_FAST:Lorg/mtr/mod/resource/DoorAnimationType;
+      28: aastore
+      29: dup
+      30: iconst_4
+      31: getstatic     #161                // Field PLUG_SLOW:Lorg/mtr/mod/resource/DoorAnimationType;
+      34: aastore
+      35: dup
+      36: iconst_5
+      37: getstatic     #163                // Field PLUG_SLOW_2:Lorg/mtr/mod/resource/DoorAnimationType;
+      40: aastore
+      41: dup
+      42: bipush        6
+      44: getstatic     #165                // Field PLUG_SLOW_3:Lorg/mtr/mod/resource/DoorAnimationType;
+      47: aastore
+      48: dup
+      49: bipush        7
+      51: getstatic     #167                // Field BOUNCY_1:Lorg/mtr/mod/resource/DoorAnimationType;
+      54: aastore
+      55: dup
+      56: bipush        8
+      58: getstatic     #169                // Field BOUNCY_2:Lorg/mtr/mod/resource/DoorAnimationType;
+      61: aastore
+      62: dup
+      63: bipush        9
+      65: getstatic     #171                // Field MLR:Lorg/mtr/mod/resource/DoorAnimationType;
+      68: aastore
+      69: dup
+      70: bipush        10
+      72: getstatic     #173                // Field R179:Lorg/mtr/mod/resource/DoorAnimationType;
+      75: aastore
+      76: dup
+      77: bipush        11
+      79: getstatic     #175                // Field R211:Lorg/mtr/mod/resource/DoorAnimationType;
+      82: aastore
+      83: areturn
+
+  static {};
+    Code:
+       0: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+       3: dup
+       4: ldc           #177                // String STANDARD
+       6: iconst_0
+       7: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+      10: putstatic     #153                // Field STANDARD:Lorg/mtr/mod/resource/DoorAnimationType;
+      13: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+      16: dup
+      17: ldc           #179                // String STANDARD_SLOW
+      19: iconst_1
+      20: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+      23: putstatic     #155                // Field STANDARD_SLOW:Lorg/mtr/mod/resource/DoorAnimationType;
+      26: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+      29: dup
+      30: ldc           #180                // String CONSTANT
+      32: iconst_2
+      33: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+      36: putstatic     #157                // Field CONSTANT:Lorg/mtr/mod/resource/DoorAnimationType;
+      39: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+      42: dup
+      43: ldc           #181                // String PLUG_FAST
+      45: iconst_3
+      46: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+      49: putstatic     #159                // Field PLUG_FAST:Lorg/mtr/mod/resource/DoorAnimationType;
+      52: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+      55: dup
+      56: ldc           #182                // String PLUG_SLOW
+      58: iconst_4
+      59: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+      62: putstatic     #161                // Field PLUG_SLOW:Lorg/mtr/mod/resource/DoorAnimationType;
+      65: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+      68: dup
+      69: ldc           #183                // String PLUG_SLOW_2
+      71: iconst_5
+      72: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+      75: putstatic     #163                // Field PLUG_SLOW_2:Lorg/mtr/mod/resource/DoorAnimationType;
+      78: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+      81: dup
+      82: ldc           #184                // String PLUG_SLOW_3
+      84: bipush        6
+      86: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+      89: putstatic     #165                // Field PLUG_SLOW_3:Lorg/mtr/mod/resource/DoorAnimationType;
+      92: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+      95: dup
+      96: ldc           #185                // String BOUNCY_1
+      98: bipush        7
+     100: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+     103: putstatic     #167                // Field BOUNCY_1:Lorg/mtr/mod/resource/DoorAnimationType;
+     106: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+     109: dup
+     110: ldc           #186                // String BOUNCY_2
+     112: bipush        8
+     114: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+     117: putstatic     #169                // Field BOUNCY_2:Lorg/mtr/mod/resource/DoorAnimationType;
+     120: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+     123: dup
+     124: ldc           #187                // String MLR
+     126: bipush        9
+     128: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+     131: putstatic     #171                // Field MLR:Lorg/mtr/mod/resource/DoorAnimationType;
+     134: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+     137: dup
+     138: ldc           #188                // String R179
+     140: bipush        10
+     142: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+     145: putstatic     #173                // Field R179:Lorg/mtr/mod/resource/DoorAnimationType;
+     148: new           #2                  // class org/mtr/mod/resource/DoorAnimationType
+     151: dup
+     152: ldc           #189                // String R211
+     154: bipush        11
+     156: invokespecial #178                // Method "<init>":(Ljava/lang/String;I)V
+     159: putstatic     #175                // Field R211:Lorg/mtr/mod/resource/DoorAnimationType;
+     162: invokestatic  #191                // Method $values:()[Lorg/mtr/mod/resource/DoorAnimationType;
+     165: putstatic     #27                 // Field $VALUES:[Lorg/mtr/mod/resource/DoorAnimationType;
+     168: return
+}

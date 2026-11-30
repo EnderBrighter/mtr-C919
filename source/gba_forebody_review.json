@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "bird_chinese_title_overlapping_pixels": 0,
+  "threshold_alpha": 32,
+  "atlas_projection": [
+    4096,
+    700
+  ],
+  "geometry": "same Chinese-title glyphs, spacing, shear, size and position as production atlas",
+  "flowers": "three separate manually fitted path groups, no embedded bitmap",
+  "ship": "independent vector hull, deckhouse, radar and red accents",
+  "limitations": "Geometric overlap and source checks; not an in-game test"
+}

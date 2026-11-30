@@ -1,0 +1,27 @@
+{
+  "modelYOffset": 0,
+  "parts": [
+    {
+      "names": [
+        "interior"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "condition": "NORMAL",
+      "renderStage": "INTERIOR",
+      "type": "NORMAL"
+    },
+    {
+      "names": [
+        "cabin_lights"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "condition": "NORMAL",
+      "renderStage": "ALWAYS_ON_LIGHT",
+      "type": "NORMAL"
+    }
+  ]
+}

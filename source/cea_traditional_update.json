@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "livery_atlases_checked": 9,
+  "wing_rgb": [
+    239,
+    242,
+    244
+  ],
+  "fuselage_white_rgb": [
+    241,
+    244,
+    246
+  ],
+  "traditional_inscription": "中國東方航空",
+  "corporate_glyph_paths_reused": 6,
+  "corporate_glyph_source": "references/branding/cea_full.svg#g2",
+  "changed_runtime_files": [
+    "cca.png",
+    "cea.png",
+    "comac.png",
+    "comac_express.png",
+    "comac_white.png",
+    "csn.png",
+    "csn_gba.png",
+    "csn_new.png",
+    "yangtze.png"
+  ],
+  "geometry_changed": false,
+  "scope": "Texture/glyph checks and unchanged geometry hashes; not factory paint code or in-game acceptance"
+}

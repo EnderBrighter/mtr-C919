@@ -1,0 +1,388 @@
+{
+  "vehicles": [
+    {
+      "id": "c919_cea",
+      "name": "C919 | 东方航空 B-919A",
+      "color": "153B75",
+      "transportMode": "AIRPLANE",
+      "length": 38.9,
+      "width": 3.96,
+      "bogie1Position": -14.17,
+      "bogie2Position": -0.7015,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "hasGangway1": false,
+      "hasGangway2": false,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "description": "164座。",
+      "tags": [
+        "family:C919",
+        "brand:东方航空",
+        "cabin:cea164",
+        "gear:auto"
+      ],
+      "models": [
+        {
+          "textureResource": "c919:models/cea.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/c919.obj",
+          "modelPropertiesResource": "c919:properties/auto.json"
+        },
+        {
+          "textureResource": "c919:models/cea.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/cabin_cea164.obj",
+          "modelPropertiesResource": "c919:properties/cabin.json"
+        },
+        {
+          "textureResource": "c919:models/invisible.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": false,
+          "modelResource": "c919:models/collision.bbmodel",
+          "modelPropertiesResource": "c919:properties/collision.json"
+        }
+      ],
+      "bogie1Models": [],
+      "bogie2Models": []
+    },
+    {
+      "id": "c919_cca",
+      "name": "C919 | 中国国际航空 B-919X",
+      "color": "CC1932",
+      "transportMode": "AIRPLANE",
+      "length": 38.9,
+      "width": 3.96,
+      "bogie1Position": -14.17,
+      "bogie2Position": -0.7015,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "hasGangway1": false,
+      "hasGangway2": false,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "description": "158座。",
+      "tags": [
+        "family:C919",
+        "brand:中国国际航空",
+        "cabin:cca158",
+        "gear:auto"
+      ],
+      "models": [
+        {
+          "textureResource": "c919:models/cca.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/c919.obj",
+          "modelPropertiesResource": "c919:properties/auto.json"
+        },
+        {
+          "textureResource": "c919:models/cca.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/cabin_cca158.obj",
+          "modelPropertiesResource": "c919:properties/cabin.json"
+        },
+        {
+          "textureResource": "c919:models/invisible.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": false,
+          "modelResource": "c919:models/collision.bbmodel",
+          "modelPropertiesResource": "c919:properties/collision.json"
+        }
+      ],
+      "bogie1Models": [],
+      "bogie2Models": []
+    },
+    {
+      "id": "c919_csn",
+      "name": "C919 | 南方航空交付版 B-919J",
+      "color": "008FC9",
+      "transportMode": "AIRPLANE",
+      "length": 38.9,
+      "width": 3.96,
+      "bogie1Position": -14.17,
+      "bogie2Position": -0.7015,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "hasGangway1": false,
+      "hasGangway2": false,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "description": "164座。",
+      "tags": [
+        "family:C919",
+        "brand:南方航空交付版",
+        "cabin:csn164",
+        "gear:auto"
+      ],
+      "models": [
+        {
+          "textureResource": "c919:models/csn.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/c919.obj",
+          "modelPropertiesResource": "c919:properties/auto.json"
+        },
+        {
+          "textureResource": "c919:models/csn.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/cabin_csn164.obj",
+          "modelPropertiesResource": "c919:properties/cabin.json"
+        },
+        {
+          "textureResource": "c919:models/invisible.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": false,
+          "modelResource": "c919:models/collision.bbmodel",
+          "modelPropertiesResource": "c919:properties/collision.json"
+        }
+      ],
+      "bogie1Models": [],
+      "bogie2Models": []
+    },
+    {
+      "id": "c919_comac",
+      "name": "C919 | 商飞经典首飞 B-001A",
+      "color": "8DC41E",
+      "transportMode": "AIRPLANE",
+      "length": 38.9,
+      "width": 3.96,
+      "bogie1Position": -14.17,
+      "bogie2Position": -0.7015,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "hasGangway1": false,
+      "hasGangway2": false,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "description": "0个乘客座位；测试设备舱示意。",
+      "tags": [
+        "family:C919",
+        "brand:商飞经典首飞",
+        "cabin:test",
+        "gear:auto"
+      ],
+      "models": [
+        {
+          "textureResource": "c919:models/comac.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/c919.obj",
+          "modelPropertiesResource": "c919:properties/auto.json"
+        },
+        {
+          "textureResource": "c919:models/comac.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/cabin_test.obj",
+          "modelPropertiesResource": "c919:properties/cabin.json"
+        },
+        {
+          "textureResource": "c919:models/invisible.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": false,
+          "modelResource": "c919:models/collision.bbmodel",
+          "modelPropertiesResource": "c919:properties/collision.json"
+        }
+      ],
+      "bogie1Models": [],
+      "bogie2Models": []
+    },
+    {
+      "id": "c919_comac_white",
+      "name": "C919 | 商飞白色交付前 B-001J",
+      "color": "8DC41E",
+      "transportMode": "AIRPLANE",
+      "length": 38.9,
+      "width": 3.96,
+      "bogie1Position": -14.17,
+      "bogie2Position": -0.7015,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "hasGangway1": false,
+      "hasGangway2": false,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "description": "164座；内饰为交付型布局近似。",
+      "tags": [
+        "family:C919",
+        "brand:商飞白色交付前",
+        "cabin:cea164",
+        "gear:auto"
+      ],
+      "models": [
+        {
+          "textureResource": "c919:models/comac_white.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/c919.obj",
+          "modelPropertiesResource": "c919:properties/auto.json"
+        },
+        {
+          "textureResource": "c919:models/comac_white.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/cabin_cea164.obj",
+          "modelPropertiesResource": "c919:properties/cabin.json"
+        },
+        {
+          "textureResource": "c919:models/invisible.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": false,
+          "modelResource": "c919:models/collision.bbmodel",
+          "modelPropertiesResource": "c919:properties/collision.json"
+        }
+      ],
+      "bogie1Models": [],
+      "bogie2Models": []
+    },
+    {
+      "id": "c919_comac_express",
+      "name": "C919 | 商飞快线 B-658M",
+      "color": "8DC41E",
+      "transportMode": "AIRPLANE",
+      "length": 38.9,
+      "width": 3.96,
+      "bogie1Position": -14.17,
+      "bogie2Position": -0.7015,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "hasGangway1": false,
+      "hasGangway2": false,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "description": "164座；内饰未确认，暂用通用布局。",
+      "tags": [
+        "family:C919",
+        "brand:商飞快线",
+        "cabin:generic164",
+        "gear:auto"
+      ],
+      "models": [
+        {
+          "textureResource": "c919:models/comac_express.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/c919.obj",
+          "modelPropertiesResource": "c919:properties/auto.json"
+        },
+        {
+          "textureResource": "c919:models/comac_express.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/cabin_cea164.obj",
+          "modelPropertiesResource": "c919:properties/cabin.json"
+        },
+        {
+          "textureResource": "c919:models/invisible.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": false,
+          "modelResource": "c919:models/collision.bbmodel",
+          "modelPropertiesResource": "c919:properties/collision.json"
+        }
+      ],
+      "bogie1Models": [],
+      "bogie2Models": []
+    },
+    {
+      "id": "c919_csn_gba",
+      "name": "C919 | 南航大美湾区 [DEMO] B-658W",
+      "color": "008FC9",
+      "transportMode": "AIRPLANE",
+      "length": 38.9,
+      "width": 3.96,
+      "bogie1Position": -14.17,
+      "bogie2Position": -0.7015,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "hasGangway1": false,
+      "hasGangway2": false,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "description": "164座；彩绘尚未完全复刻，内饰按南航三舱近似。",
+      "tags": [
+        "family:C919",
+        "brand:南航大美湾区 [DEMO]",
+        "cabin:csn164",
+        "gear:auto"
+      ],
+      "models": [
+        {
+          "textureResource": "c919:models/csn_gba.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/c919.obj",
+          "modelPropertiesResource": "c919:properties/auto.json"
+        },
+        {
+          "textureResource": "c919:models/csn_gba.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/cabin_csn164.obj",
+          "modelPropertiesResource": "c919:properties/cabin.json"
+        },
+        {
+          "textureResource": "c919:models/invisible.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": false,
+          "modelResource": "c919:models/collision.bbmodel",
+          "modelPropertiesResource": "c919:properties/collision.json"
+        }
+      ],
+      "bogie1Models": [],
+      "bogie2Models": []
+    },
+    {
+      "id": "c919_yangtze",
+      "name": "C919 | 金鹏",
+      "color": "153B75",
+      "transportMode": "AIRPLANE",
+      "length": 38.9,
+      "width": 3.96,
+      "bogie1Position": -14.17,
+      "bogie2Position": -0.7015,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "hasGangway1": false,
+      "hasGangway2": false,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "description": "164座；涂装尚未完全复刻，内饰未确认。",
+      "tags": [
+        "family:C919",
+        "brand:金鹏",
+        "cabin:unverified",
+        "gear:auto"
+      ],
+      "models": [
+        {
+          "textureResource": "c919:models/yangtze.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/c919.obj",
+          "modelPropertiesResource": "c919:properties/auto.json"
+        },
+        {
+          "textureResource": "c919:models/yangtze.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": true,
+          "modelResource": "c919:models/cabin_cea164.obj",
+          "modelPropertiesResource": "c919:properties/cabin.json"
+        },
+        {
+          "textureResource": "c919:models/invisible.png",
+          "positionDefinitionsResource": "c919:properties/positions.json",
+          "flipTextureV": false,
+          "modelResource": "c919:models/collision.bbmodel",
+          "modelPropertiesResource": "c919:properties/collision.json"
+        }
+      ],
+      "bogie1Models": [],
+      "bogie2Models": []
+    }
+  ]
+}

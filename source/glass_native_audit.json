@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "scope": "Native resource and local bytecode audit; JCM-present/absent game acceptance pending",
+  "glass_stage": "ALWAYS_ON_LIGHT",
+  "shader": "TRANSLUCENT_GLOWING",
+  "translucent": true,
+  "writeDepthBuf": false,
+  "jcm_api_references": false,
+  "glass_RGBA": {
+    "cca.png": [
+      39,
+      68,
+      84,
+      72
+    ],
+    "cea.png": [
+      39,
+      68,
+      84,
+      72
+    ],
+    "comac.png": [
+      39,
+      68,
+      84,
+      72
+    ],
+    "comac_express.png": [
+      39,
+      68,
+      84,
+      72
+    ],
+    "comac_white.png": [
+      39,
+      68,
+      84,
+      72
+    ],
+    "csn.png": [
+      39,
+      68,
+      84,
+      72
+    ],
+    "csn_gba.png": [
+      39,
+      68,
+      84,
+      72
+    ],
+    "csn_new.png": [
+      39,
+      68,
+      84,
+      72
+    ],
+    "yangtze.png": [
+      39,
+      68,
+      84,
+      72
+    ]
+  },
+  "mtr_jar_sha256": "4a20940440f56aa15369645475bf2a644ce4559603c2c23709d7cedbf44e7962",
+  "night_and_shader_acceptance": "pending"
+}

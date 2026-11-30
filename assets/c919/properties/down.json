@@ -1,0 +1,118 @@
+{
+  "modelYOffset": 0,
+  "parts": [
+    {
+      "names": [
+        "exterior"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "condition": "NORMAL",
+      "renderStage": "EXTERIOR",
+      "type": "NORMAL"
+    },
+    {
+      "names": [
+        "glass"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "condition": "NORMAL",
+      "renderStage": "INTERIOR_TRANSLUCENT",
+      "type": "NORMAL"
+    },
+    {
+      "names": [
+        "lights"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "condition": "NORMAL",
+      "renderStage": "ALWAYS_ON_LIGHT",
+      "type": "NORMAL"
+    },
+    {
+      "names": [
+        "beacon"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "condition": "NORMAL",
+      "renderStage": "ALWAYS_ON_LIGHT",
+      "type": "NORMAL",
+      "flashOnTime": 500,
+      "flashOffTime": 1000
+    },
+    {
+      "names": [
+        "door_left_front"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "condition": "NORMAL",
+      "renderStage": "EXTERIOR",
+      "type": "NORMAL",
+      "doorXMultiplier": 6,
+      "doorZMultiplier": 16,
+      "doorAnimationType": "PLUG_SLOW"
+    },
+    {
+      "names": [
+        "door_left_aft"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "condition": "NORMAL",
+      "renderStage": "EXTERIOR",
+      "type": "NORMAL",
+      "doorXMultiplier": 6,
+      "doorZMultiplier": 16,
+      "doorAnimationType": "PLUG_SLOW"
+    },
+    {
+      "names": [
+        "door_right_front"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "condition": "NORMAL",
+      "renderStage": "EXTERIOR",
+      "type": "NORMAL",
+      "doorXMultiplier": -6,
+      "doorZMultiplier": 16,
+      "doorAnimationType": "PLUG_SLOW"
+    },
+    {
+      "names": [
+        "door_right_aft"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "condition": "NORMAL",
+      "renderStage": "EXTERIOR",
+      "type": "NORMAL",
+      "doorXMultiplier": -6,
+      "doorZMultiplier": 16,
+      "doorAnimationType": "PLUG_SLOW"
+    },
+    {
+      "names": [
+        "gear"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "condition": "NORMAL",
+      "renderStage": "EXTERIOR",
+      "type": "NORMAL"
+    }
+  ]
+}

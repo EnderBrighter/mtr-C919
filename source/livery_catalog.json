@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cea",
+    "name": "东方航空",
+    "registration": "B-919A",
+    "cabin": "cea164"
+  },
+  {
+    "id": "cca",
+    "name": "中国国际航空",
+    "registration": "B-919X",
+    "cabin": "cca158"
+  },
+  {
+    "id": "csn",
+    "name": "南方航空交付版",
+    "registration": "B-919J",
+    "cabin": "csn164"
+  },
+  {
+    "id": "comac",
+    "name": "商飞经典首飞",
+    "registration": "B-001A",
+    "cabin": "test"
+  },
+  {
+    "id": "comac_white",
+    "name": "商飞白色交付前",
+    "registration": "B-001J",
+    "cabin": "cea164"
+  },
+  {
+    "id": "comac_express",
+    "name": "商飞快线",
+    "registration": "B-658M",
+    "cabin": "generic164"
+  },
+  {
+    "id": "csn_gba",
+    "name": "南航大美湾区 [DEMO]",
+    "registration": "B-658W",
+    "cabin": "csn164"
+  },
+  {
+    "id": "yangtze",
+    "name": "金鹏",
+    "registration": "",
+    "cabin": "unverified"
+  }
+]

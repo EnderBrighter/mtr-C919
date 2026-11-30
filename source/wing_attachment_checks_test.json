@@ -1,0 +1,133 @@
+{
+  "status": "PASS",
+  "scope": "Mesh contact checks; not factory CAD or in-game acceptance",
+  "cabin_scene": "test",
+  "fairing_count": 6,
+  "navigation_light_count": 4,
+  "fairing_contact_samples": [
+    {
+      "fairing": "Flap track canoe",
+      "station": 18.508200000000002,
+      "roof_overlap_m": 0.008002281188964844
+    },
+    {
+      "fairing": "Flap track canoe",
+      "station": 19.05475806451613,
+      "roof_overlap_m": 0.008019447326660156
+    },
+    {
+      "fairing": "Flap track canoe",
+      "station": 19.60131612903226,
+      "roof_overlap_m": 0.007420539855957031
+    },
+    {
+      "fairing": "Flap track canoe.001",
+      "station": 19.640296842105265,
+      "roof_overlap_m": 0.007805824279785156
+    },
+    {
+      "fairing": "Flap track canoe.001",
+      "station": 20.026373684210526,
+      "roof_overlap_m": 0.0077991485595703125
+    },
+    {
+      "fairing": "Flap track canoe.001",
+      "station": 20.41245052631579,
+      "roof_overlap_m": 0.007222175598144531
+    },
+    {
+      "fairing": "Flap track canoe.002",
+      "station": 20.8747584,
+      "roof_overlap_m": 0.007788658142089844
+    },
+    {
+      "fairing": "Flap track canoe.002",
+      "station": 21.158796,
+      "roof_overlap_m": 0.0077724456787109375
+    },
+    {
+      "fairing": "Flap track canoe.002",
+      "station": 21.4428336,
+      "roof_overlap_m": 0.0060863494873046875
+    },
+    {
+      "fairing": "Flap track canoe.003",
+      "station": 18.508200000000002,
+      "roof_overlap_m": 0.007120609283447266
+    },
+    {
+      "fairing": "Flap track canoe.003",
+      "station": 19.05475806451613,
+      "roof_overlap_m": 0.007121086120605469
+    },
+    {
+      "fairing": "Flap track canoe.003",
+      "station": 19.60131612903226,
+      "roof_overlap_m": 0.00649261474609375
+    },
+    {
+      "fairing": "Flap track canoe.004",
+      "station": 19.640296842105265,
+      "roof_overlap_m": 0.007287025451660156
+    },
+    {
+      "fairing": "Flap track canoe.004",
+      "station": 20.026373684210526,
+      "roof_overlap_m": 0.0073032379150390625
+    },
+    {
+      "fairing": "Flap track canoe.004",
+      "station": 20.41245052631579,
+      "roof_overlap_m": 0.006751060485839844
+    },
+    {
+      "fairing": "Flap track canoe.005",
+      "station": 20.8747584,
+      "roof_overlap_m": 0.007274627685546875
+    },
+    {
+      "fairing": "Flap track canoe.005",
+      "station": 21.158796,
+      "roof_overlap_m": 0.0072784423828125
+    },
+    {
+      "fairing": "Flap track canoe.005",
+      "station": 21.4428336,
+      "roof_overlap_m": 0.005616188049316406
+    }
+  ],
+  "light_contacts": [
+    {
+      "light": "Navigation light aft",
+      "side": -1,
+      "aircraft_side": "starboard",
+      "verified_color": "white",
+      "max_surface_error_m": 1.869201664561615e-07,
+      "seat_overlap_m": 0.002
+    },
+    {
+      "light": "Navigation light aft.001",
+      "side": 1,
+      "aircraft_side": "port",
+      "verified_color": "white",
+      "max_surface_error_m": 2.0408630367896308e-06,
+      "seat_overlap_m": 0.002
+    },
+    {
+      "light": "Navigation light front",
+      "side": -1,
+      "aircraft_side": "starboard",
+      "verified_color": "green",
+      "max_surface_error_m": 1.869201664561615e-07,
+      "seat_overlap_m": 0.002
+    },
+    {
+      "light": "Navigation light front.001",
+      "side": 1,
+      "aircraft_side": "port",
+      "verified_color": "red",
+      "max_surface_error_m": 2.0942687992686615e-06,
+      "seat_overlap_m": 0.002
+    }
+  ]
+}

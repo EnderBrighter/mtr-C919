@@ -1,0 +1,3 @@
+import zipfile,pathlib,json
+z=zipfile.ZipFile(r'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\mods\[MTR4.0.5]MTR-fabric-4.0.5+1.20.4.jar')
+b=json.loads(z.read('assets/mtr/models/vehicle/a320.bbmodel'));pathlib.Path('references/a320_structure.json').write_text(json.dumps({k:v for k,v in b.items() if k!='textures'},indent=2),encoding='utf8');print([(e['name'],e.get('from'),e.get('to')) for e in b['elements'] if any(s in e['name'] for s in ['floor','doorway'])][:30]);print([(x.get('name'),len(x.get('children',[]))) for x in b['outliner']]);print(z.read('assets/mtr/properties/vehicle/a320_landing_gear.json').decode())

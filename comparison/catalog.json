@@ -1,0 +1,145 @@
+[
+  {
+    "id": "cea",
+    "name": "东方航空",
+    "reg": "B-919A",
+    "status": "包内近似制作",
+    "what": "东航日常外观；本包用 B-919A 机号，但按你的要求省略了“全球首架”纪念印章。",
+    "difference": "别的对话把带印章的 B-919A 单列；本包主动省略印章，所以不会与那张纪念版照片完全相同。",
+    "cabin": "164 座：8 公务＋156 经济。",
+    "url": "https://www.xinhuanet.com/politics/2023-05/28/c_1129650925.htm",
+    "inpack": true
+  },
+  {
+    "id": "cca",
+    "name": "中国国际航空",
+    "reg": "B-919X",
+    "status": "包内近似制作",
+    "what": "国航标准外观：红凤凰、五星红旗和蓝色线条。",
+    "difference": "C919 是机型；B-919X 才是这架飞机的机号。它与东航、南航不是同一架换壳的实机。",
+    "cabin": "158 座：8 公务＋150 经济。",
+    "url": "https://www.comac.cc/xwzx/gsxw/202408/28/t20240828_7391353.shtml",
+    "inpack": true
+  },
+  {
+    "id": "csn",
+    "name": "南方航空交付版",
+    "reg": "B-919J",
+    "status": "包内近似制作",
+    "what": "南航日常外观：蓝尾、红木棉花、蓝金腰线、机头下方红色 C919。",
+    "difference": "腰线已按机鼻与机尾收束调整，仍是照片近似。不能用 A350 的腰线或全机比例来校准 C919。",
+    "cabin": "164 座：8 公务＋18 明珠经济＋138 经济。",
+    "url": "https://www.csairgroup.cn/cn/xwzx55/nhxw6/2024090209391061713/0/index.html",
+    "inpack": true
+  },
+  {
+    "id": "comac",
+    "name": "商飞经典首飞",
+    "reg": "B-001A",
+    "status": "包内近似制作",
+    "what": "商飞早期经典试飞外观：绿尾、白色斜向 C919、大块蓝色斜带。",
+    "difference": "这里代表 B-001A 首飞机。B-001C、B-001D 等虽然也可能是同家族图案，探头和试飞设备不一定相同。",
+    "cabin": "测试仪器舱示意，不装普通航司座椅。",
+    "url": "https://www.honeywellaerospace.com/us/en/about-us/press-release/2017/05/innovative-honeywell-technologies-help-comacs-c919-soar",
+    "inpack": true
+  },
+  {
+    "id": "comac_white",
+    "name": "商飞白色交付前",
+    "reg": "B-001J",
+    "status": "包内近似制作",
+    "what": "商飞白机身＋绿尾的交付前阶段，代表编号 B-001J。",
+    "difference": "B-001J 在不同时间有白尾、绿尾等阶段。另一个对话拆开统计；当前包只做绿尾这一阶段，不代表 2022-05-14 白尾状态。",
+    "cabin": "采用量产交付型客舱近似，不能据外皮断定当时全部内装。",
+    "url": "https://www.jetphotos.com/photo/10716798",
+    "inpack": true
+  },
+  {
+    "id": "comac_express",
+    "name": "商飞快线",
+    "reg": "B-658M",
+    "status": "包内近似制作",
+    "what": "商飞快线 B-658M：绿尾斜向 C919、蓝色后机身、酒红商飞标志与标题。",
+    "difference": "此前白尾布局含推测，已经纠正；右侧现在有对应快线实拍，不再用空白参考或别的试飞机顶替。精确喷绘尺寸及内饰仍未取得原厂资料。",
+    "cabin": "内饰未独立核实，暂用通用 164 座。",
+    "url": "https://news.hubeidaily.net/mobile/c_4847982.html",
+    "inpack": true
+  },
+  {
+    "id": "csn_gba",
+    "name": "南航大美湾区 [DEMO]",
+    "reg": "B-658W",
+    "status": "DEMO",
+    "what": "大美湾区：清晰标准字、字号字距及桥梁人物位置返修；仍为 DEMO。",
+    "difference": "停用照片描摹文字。以第1扇普通舷窗起编号：中文对应第1—7窗区域，英文对应第10—16窗并在应急门前收尾。小桥塔前移至第15窗，桥面降低；粉色娃娃前移至第32窗、白色娃娃至第41—42窗下方，并抬高。附窗位编号与人物位置对照，活动字样和人物造型仍有近似。",
+    "cabin": "沿用南航三舱；该机具体座椅代际尚未独立证实。",
+    "url": "https://www.gdhmo.gov.cn/xwzx/hzjl/shfz/content/mpost_101609.html",
+    "inpack": true
+  },
+  {
+    "id": "yangtze",
+    "name": "金鹏",
+    "reg": "未绑定可靠机号",
+    "status": "DEMO",
+    "what": "金鹏：中文按官网运输条款中较大平面标志拟合，英文使用干净字体轮廓；仍为 DEMO。",
+    "difference": "英文长度由9.10米收至5.55米，范围9.80—15.35米；中文前移至6.30—9.55米。HNA／海航航空整组下移0.18米，与驾驶舱窗拉开。特殊C919保留照片拟合轮廓；遮蔽区域仍为近似。",
+    "cabin": "没有可靠内舱资料，暂用通用 164 座。",
+    "url": "https://www.yzr.com.cn/",
+    "inpack": true
+  },
+  {
+    "id": "cea_first",
+    "name": "东航“全球首架”纪念标识",
+    "reg": "B-919A",
+    "status": "未制作／仅参考",
+    "what": "在东航标准外观上增加中国印与英文纪念标识。",
+    "difference": "你此前要求不放纪念宣传字样，本包因此省略；该对话单独计数的是带标识版本。",
+    "cabin": "不凭涂装推断内饰。",
+    "url": "https://www.xinhuanet.com/politics/2023-05/28/c_1129650925.htm",
+    "inpack": false
+  },
+  {
+    "id": "cea_red",
+    "name": "东航“闪耀中国红”活动贴纸",
+    "reg": "B-658E 等；B-657T 对应状态需另核对",
+    "status": "未制作／仅参考",
+    "what": "在标准涂装上增加央视新闻相关活动标识，并非把全机涂成红色。",
+    "difference": "当前按你的要求省略活动贴纸。对话中的搜索词不足以确认每张图和机号均匹配。",
+    "cabin": "不凭涂装推断内饰。",
+    "url": "https://news.cctv.cn/2025/03/30/ARTIITHkadQdzBC9JoM3OLLe250330.shtml",
+    "inpack": false
+  },
+  {
+    "id": "gac",
+    "name": "南航广汽传祺历史广告彩绘",
+    "reg": "B-657X",
+    "status": "未制作／仅参考",
+    "what": "一架曾喷涂商业广告的 C919。",
+    "difference": "按你要求不制作广告。照片1959801标注拍摄2026-06-24，仍见广告状态；退涂确切日期未证实，不能用其他日期的标准涂装照片反推。",
+    "cabin": "不凭涂装推断内饰。",
+    "url": "https://xzphotos.net/gallery/hot-news-info.php?id=290",
+    "inpack": false
+  },
+  {
+    "id": "white_early",
+    "name": "B-001J 早期白尾状态",
+    "reg": "B-001J · 2022-05-14",
+    "status": "未制作／仅参考",
+    "what": "白机身、白尾并带商飞标志；不是完全没有标识。",
+    "difference": "科技部转载的商飞供图可确认白尾。当前绿尾版本与其不是同一时间的外观；两者机号相同也会看起来不同。",
+    "cabin": "不凭涂装推断内饰。",
+    "url": "https://www.most.gov.cn/ztzl/zdzx/mtjj/202205/t20220517_6806.html",
+    "inpack": false
+  },
+  {
+    "id": "primer",
+    "name": "试飞机底漆状态",
+    "reg": "106 架机 · 2019-12-27；其他试飞机分开核对",
+    "status": "未制作／仅参考",
+    "what": "制造或试飞过程中的绿色/黄色底漆外观，不能当成航司正式彩绘。",
+    "difference": "该对话把 104/106 与 105 底漆外观分成两项；此处只展示有日期的 106 架机官方供图，不凭关键词替其他飞机确定配色。",
+    "cabin": "不凭涂装推断内饰。",
+    "url": "https://www.most.gov.cn/ztzl/zdzx/tpxw/201912/t20191231_6489.html",
+    "inpack": false
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "scope": "Actual exported OBJ: exposed upper/lower front faces and constant metre UV projection; not an in-game retest",
+  "upper_triangles": 600,
+  "hidden_root_fold_triangles_without_lettering": 0,
+  "uv_error_max": 6.362122434433459e-08,
+  "physical_projection_scale_min": 0.9952307603428283,
+  "physical_projection_scale_max": 0.9999984764315332,
+  "documented_glyph_height_m": 0.8,
+  "rays": [
+    {
+      "side": -1,
+      "span_m": 9.003,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.9920390139530186,
+      "lower_normal_y": -0.9938460187724627
+    },
+    {
+      "side": -1,
+      "span_m": 10.103,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.992211967715498,
+      "lower_normal_y": -0.9938599627851226
+    },
+    {
+      "side": -1,
+      "span_m": 11.803,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.9909556055118085,
+      "lower_normal_y": -0.9940914503546808
+    },
+    {
+      "side": -1,
+      "span_m": 12.253,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.9909556055118085,
+      "lower_normal_y": -0.9940914503546808
+    },
+    {
+      "side": -1,
+      "span_m": 13.503,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.9909556055118085,
+      "lower_normal_y": -0.9940914503546808
+    },
+    {
+      "side": -1,
+      "span_m": 15.003,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.9909556055118085,
+      "lower_normal_y": -0.9940914503546808
+    },
+    {
+      "side": 1,
+      "span_m": 9.003,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.9920390139530186,
+      "lower_normal_y": -0.9938460187724627
+    },
+    {
+      "side": 1,
+      "span_m": 10.103,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.992211967715498,
+      "lower_normal_y": -0.9938599627851226
+    },
+    {
+      "side": 1,
+      "span_m": 11.803,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.9909556055118085,
+      "lower_normal_y": -0.9940914503546808
+    },
+    {
+      "side": 1,
+      "span_m": 12.253,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.9909556055118085,
+      "lower_normal_y": -0.9940914503546808
+    },
+    {
+      "side": 1,
+      "span_m": 13.503,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.9909556055118085,
+      "lower_normal_y": -0.9940914503546808
+    },
+    {
+      "side": 1,
+      "span_m": 15.003,
+      "top_marking_surface": true,
+      "underside_marking_surface": false,
+      "upper_normal_y": 0.9909556055118085,
+      "lower_normal_y": -0.9940914503546808
+    }
+  ],
+  "missing_surfaces": "Unreferenced wing markings remain blank"
+}

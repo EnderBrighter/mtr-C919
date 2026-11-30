@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cea",
+    "name": "东方航空 B-919A",
+    "english": "China Eastern",
+    "color": "003B71"
+  },
+  {
+    "id": "cca",
+    "name": "中国国际航空 B-919X",
+    "english": "Air China",
+    "color": "CC1932"
+  },
+  {
+    "id": "csn",
+    "name": "南方航空 B-919J",
+    "english": "China Southern",
+    "color": "008FC9"
+  },
+  {
+    "id": "comac",
+    "name": "商飞经典试飞 B-001F",
+    "english": "COMAC classic",
+    "color": "8DC41E"
+  },
+  {
+    "id": "comac_white",
+    "name": "商飞白色试飞 B-001J",
+    "english": "COMAC white",
+    "color": "8DC41E"
+  },
+  {
+    "id": "csn_gba",
+    "name": "南航大美湾区〔简化参考〕",
+    "english": "China Southern GBA - simplified",
+    "color": "20B3CF"
+  },
+  {
+    "id": "yangtze",
+    "name": "金鹏航空〔简化参考 / 交付未核实〕",
+    "english": "Yangtze - reference",
+    "color": "CF5B23"
+  }
+]

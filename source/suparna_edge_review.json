@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "method": "corner-aware contour fitting; straight edges and curved runs treated separately",
+  "source_tolerance_px": {
+    "chinese": 1.0,
+    "c919": 1.0
+  },
+  "english": [
+    {
+      "side": 0,
+      "box": [
+        1032,
+        50,
+        1616,
+        170
+      ],
+      "pixels_identical": true
+    },
+    {
+      "side": 1,
+      "box": [
+        1032,
+        750,
+        1616,
+        870
+      ],
+      "pixels_identical": true
+    }
+  ],
+  "path_commands": {
+    "chinese_before": 861,
+    "chinese_after": 289,
+    "c919_before": 537,
+    "c919_after": 163
+  },
+  "placement_and_size": "same production label parameters",
+  "limitations": "source contour approximation, final 4096 atlas still has normal raster sampling; no in-game test"
+}

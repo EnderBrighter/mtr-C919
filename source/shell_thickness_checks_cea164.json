@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "cabin": "cea164",
+  "scope": "Geometric edge closure and front-facing rays; in-game retest pending",
+  "parts": [
+    {
+      "part": "door_left_front",
+      "closed_edges": 332,
+      "rays_from_thickness": 6,
+      "nearest_hit_m": 0.03657432645559311
+    },
+    {
+      "part": "door_right_front",
+      "closed_edges": 332,
+      "rays_from_thickness": 6,
+      "nearest_hit_m": 0.03628639504313469
+    },
+    {
+      "part": "door_left_aft",
+      "closed_edges": 332,
+      "rays_from_thickness": 6,
+      "nearest_hit_m": 0.03698631003499031
+    },
+    {
+      "part": "door_right_aft",
+      "closed_edges": 332,
+      "rays_from_thickness": 6,
+      "nearest_hit_m": 0.03691680356860161
+    },
+    {
+      "part": "fuselage",
+      "closed_edges": 69648,
+      "rays_from_thickness": 18,
+      "nearest_hit_m": 0.029864689335227013
+    }
+  ]
+}

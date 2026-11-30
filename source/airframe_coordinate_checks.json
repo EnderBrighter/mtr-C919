@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "scope": "Source world vertices versus actual runtime OBJ; static nominal planning datum, not in-game acceptance",
+  "source_vertices": 185806,
+  "obj_vertices": 185806,
+  "source_to_obj": "(X,Y,Z) -> (X,Z,-Y), metres; no translation",
+  "modelYOffset": 0,
+  "nose_to_nose_gear_m": 5.28,
+  "wheelbase_m": 13.4685,
+  "main_strut_track_m": 7.62,
+  "overall_tyre_width_m": 8.9789,
+  "engine_clearance_m": 0.699999988079071,
+  "fuselage_roof_m": 5.966000080108643,
+  "wheels": [
+    {
+      "name": "Tyre",
+      "centre_x_m": -0.2499999925494194,
+      "station_m": 5.28,
+      "width_m": 0.22351999580860138,
+      "diameter_m": 0.7620000243186951,
+      "pair_spacing_m": 0.5
+    },
+    {
+      "name": "Tyre.001",
+      "centre_x_m": 0.2499999925494194,
+      "station_m": 5.28,
+      "width_m": 0.22351999580860138,
+      "diameter_m": 0.7620000243186951,
+      "pair_spacing_m": 0.5
+    },
+    {
+      "name": "Tyre.002",
+      "centre_x_m": -4.273550033569336,
+      "station_m": 18.7485,
+      "width_m": 0.43179988861083984,
+      "diameter_m": 1.1684000492095947,
+      "pair_spacing_m": 0.9271
+    },
+    {
+      "name": "Tyre.003",
+      "centre_x_m": -3.3464499711990356,
+      "station_m": 18.7485,
+      "width_m": 0.43180012702941895,
+      "diameter_m": 1.1684000492095947,
+      "pair_spacing_m": 0.9271
+    },
+    {
+      "name": "Tyre.004",
+      "centre_x_m": 3.3464499711990356,
+      "station_m": 18.7485,
+      "width_m": 0.43180012702941895,
+      "diameter_m": 1.1684000492095947,
+      "pair_spacing_m": 0.9271
+    },
+    {
+      "name": "Tyre.005",
+      "centre_x_m": 4.273550033569336,
+      "station_m": 18.7485,
+      "width_m": 0.43179988861083984,
+      "diameter_m": 1.1684000492095947,
+      "pair_spacing_m": 0.9271
+    }
+  ]
+}

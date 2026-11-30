@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "tested_entries": 13,
+  "embedded_images_loaded": true,
+  "tested": "Desktop/mobile layout; selection; missing-reference labels; DEMO filter; unbuilt states; B001J search; image gallery; zoom dialog",
+  "browser": "Headless Microsoft Edge",
+  "javascript_errors": []
+}

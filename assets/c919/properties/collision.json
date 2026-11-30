@@ -1,0 +1,54 @@
+{
+  "modelYOffset": 0,
+  "parts": [
+    {
+      "names": [
+        "floor_0",
+        "floor_1",
+        "floor_2",
+        "floor_3",
+        "floor_4",
+        "floor_5",
+        "floor_6",
+        "floor_7",
+        "floor_8",
+        "floor_9",
+        "floor_10",
+        "floor_11",
+        "floor_12",
+        "floor_13",
+        "floor_14",
+        "floor_15",
+        "floor_16",
+        "floor_17",
+        "floor_18",
+        "floor_19",
+        "floor_20",
+        "floor_21",
+        "floor_22",
+        "floor_23",
+        "floor_24",
+        "floor_25",
+        "floor_26",
+        "floor_27",
+        "floor_28"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "type": "FLOOR"
+    },
+    {
+      "names": [
+        "doorway_front-1",
+        "doorway_front1",
+        "doorway_aft-1",
+        "doorway_aft1"
+      ],
+      "positionDefinitions": [
+        "main"
+      ],
+      "type": "DOORWAY"
+    }
+  ]
+}
